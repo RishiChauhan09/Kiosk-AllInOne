@@ -24,6 +24,17 @@ namespace ArcadeLX.Manager {
             countdownText.gameObject.SetActive(false);
         }
 
+        /// <summary>
+        /// This function is called when the object becomes enabled and active.
+        /// </summary>
+        private void OnEnable() {
+            countdownText.gameObject.SetActive(false);
+            isCallibrating = false;
+            isCallibrated = false;
+            fillImage.DOKill();
+            fillImage.fillAmount = 0;
+        }
+
 
         void Update() {
             if (isCallibrated) return; //If Callibrated Dont do anything
@@ -49,6 +60,7 @@ namespace ArcadeLX.Manager {
 
             countdownText.gameObject.SetActive(false);
             isCallibrating = false;
+            isCallibrated = false;
             fillImage.DOKill();
             fillImage.fillAmount = 0;
         }

@@ -42,7 +42,7 @@ namespace ArcadeLX.Manager
         // Only Execute if 404
         public void OnErrorCodeFound(int errorCode)
         {
-            if (errorCode != 404) return;
+            //if (errorCode != 404) return;
 
             foreach (var errorCodeData in errorCodeDatas)
             {
