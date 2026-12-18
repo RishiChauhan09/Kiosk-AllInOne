@@ -1,9 +1,9 @@
 
 {
-  "name": "com.arcadelx.kiosk-tutorials",
-  "version": "1.1.2",
-  "displayName": "Kiosk Tutorials",
-  "description": "Reusable Tutorial for kiosk projects.",
+  "name": "com.arcadelx.kiosk-all-in-one",
+  "version": "2.0.0",
+  "displayName": "Kiosk All In One",
+  "description": "Reusable All in one for kiosk projects.",
   "unity": "2022.3",
   "author": {
     "name": "ArcadeLX"

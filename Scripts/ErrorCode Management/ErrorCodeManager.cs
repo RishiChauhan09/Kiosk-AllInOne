@@ -65,10 +65,6 @@ namespace ArcadeLX.Manager
             OnErrorCodeFound(404);
         }
 
-
-
-
-
         #region Usless Maybe
 
         // [SerializeField] private TMP_Text countdownText;

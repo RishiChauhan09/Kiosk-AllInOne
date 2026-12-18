@@ -1,3 +1,4 @@
+using Arcadelx.Analytics;
 using System;
 using System.Collections;
 using TMPro;
@@ -82,6 +83,8 @@ namespace ArcadeLX.Manager {
         void TutorialComplete() {
             gameObject.SetActive(false);
             OnTutorialCompleted?.Invoke();
+
+            AnalyticsManager.LogEvent(GameAnalyticsEvent.GameStarted);
         }
 
         /// <summary>
